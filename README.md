@@ -164,13 +164,15 @@ docs/plataforma/         plan, convenciones y tareas de cada persona
 ## Capturas
 
 <table>
-  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Portada: «Un pueblo de 5.000. Catorce equipos.»"></td><td width="50%"><img src="assets/captura-3.jpg" alt="Noticias con filtros por tema y la última crónica destacada"></td></tr>
-  <tr><td align="center"><sub>Portada: «Un pueblo de 5.000. Catorce equipos.»</sub></td><td align="center"><sub>Noticias con filtros por tema y la última crónica destacada</sub></td></tr>
-  <tr><td width="50%"><img src="assets/captura-4.jpg" alt="«Hazte socio 26/27» con los cuatro carnets y su precio"></td><td width="50%"><img src="assets/captura-5.jpg" alt="Tienda con las camisetas de la temporada y su precio para socios"></td></tr>
-  <tr><td align="center"><sub>«Hazte socio 26/27» con los cuatro carnets y su precio</sub></td><td align="center"><sub>Tienda con las camisetas de la temporada y su precio para socios</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Portada: «Espartanas» y el titular «De Pozuelo a la élite.»"></td><td width="50%"><img src="assets/captura-2.jpg" alt="Partidos: el próximo en casa con sus entradas, la clasificación y el último resultado"></td></tr>
+  <tr><td align="center"><sub>Portada: «Espartanas» y el titular «De Pozuelo a la élite.»</sub></td><td align="center"><sub>Partidos: el próximo en casa con sus entradas, la clasificación y el último resultado</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-3.jpg" alt="Noticias con filtros por tema y la última crónica destacada"></td><td width="50%"><img src="assets/captura-4.jpg" alt="Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio"></td></tr>
+  <tr><td align="center"><sub>Noticias con filtros por tema y la última crónica destacada</sub></td><td align="center"><sub>Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-5.jpg" alt="Tienda con las equipaciones de la Liga Guerreras Iberdrola: la roja y la rosa"></td></tr>
+  <tr><td align="center"><sub>Tienda con las equipaciones de la Liga Guerreras Iberdrola: la roja y la rosa</sub></td></tr>
 </table>
 
-<p align="center"><img src="assets/movil-6.jpg" alt="La portada en el móvil" width="300"><br><sub>La portada en el móvil</sub></p>
+<p align="center"><img src="assets/movil-6.jpg" alt="La portada en el móvil, con los botones para hacerse socio y comprar entradas" width="300"><br><sub>La portada en el móvil, con los botones para hacerse socio y comprar entradas</sub></p>
 
 ## Lo que aprendí
 
