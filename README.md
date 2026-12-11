@@ -61,10 +61,10 @@ El club, el primer equipo femenino de Castilla-La Mancha en la Liga Guerreras Ib
 ## Qué hice
 
 - **Mi parte, la base:** el esquema en Supabase, el acceso del personal con doble factor, la estructura del panel y la presencia en tiempo real.
-- **Rehíce las 15 páginas de la web antigua,** idénticas al píxel, ya sobre React, para que el club no notara el cambio.
+- **Empecé rehaciendo las 15 páginas de la web antigua,** idénticas al píxel, ya sobre React. Después la rediseñamos entera alrededor de Las Espartanas.
 - **Git como un equipo de verdad:** una rama por persona, y cada cambio pasa por pull request y pruebas antes de producción.
 - **Más alcance:** la versión en inglés con DeepL, la sincronización con Instagram y YouTube, y las páginas generadas de forma previa para el SEO.
-- **Más rápida:** bajé el peso de la portada de 2.162 a 1.065 KB.
+- **Más rápida:** bajé el JavaScript al entrar de 225 a 140 KB y puse un límite que el CI comprueba en cada pull request, con Lighthouse en el móvil.
 
 ## Arquitectura
 
@@ -109,7 +109,7 @@ docs/plataforma/         plan, convenciones y tareas de cada persona
 
 <p align="center"><img src="assets/lenguajes.png" alt="Reparto de lenguajes del código" width="100%"></p>
 
-<sub>El CSS de la web pública es propio, para que quedara idéntica a la web antigua; el panel usa Tailwind.</sub>
+<sub>El CSS de la web pública es propio, con el diseño de Las Espartanas; el panel usa Tailwind.</sub>
 
 | | |
 | --- | --- |
@@ -155,8 +155,8 @@ docs/plataforma/         plan, convenciones y tareas de cada persona
 
 <table>
   <tr>
-    <td align="center" width="33%"><h1>15</h1><sub>páginas de la web antigua rehechas, idénticas al píxel</sub></td>
-    <td align="center" width="33%"><h1>51 %</h1><sub>menos peso en la portada: de 2.162 a 1.065 KB</sub></td>
+    <td align="center" width="33%"><h1>237</h1><sub>pull requests revisados y probados antes de producción; 142 son míos</sub></td>
+    <td align="center" width="33%"><h1>155 KB</h1><sub>de JavaScript al entrar (eran 225), vigilado en cada pull request</sub></td>
     <td align="center" width="33%"><h1>5</h1><sub>personas en el mismo código, cada una en su rama</sub></td>
   </tr>
 </table>
