@@ -118,10 +118,10 @@ docs/plataforma/         plan, convenciones y tareas de cada persona
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui-titulo-capturas-oscuro.png"><img src="assets/ui-titulo-capturas-claro.png" alt="Capturas" width="100%"></picture>
 
 <table>
-  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Portada: «Espartanas» y el titular «De Pozuelo a la élite.»"></td><td width="50%"><img src="assets/captura-2.jpg" alt="Partidos: el próximo en casa con sus entradas, la clasificación y el último resultado"></td></tr>
-  <tr><td align="center"><sub>Portada: «Espartanas» y el titular «De Pozuelo a la élite.»</sub></td><td align="center"><sub>Partidos: el próximo en casa con sus entradas, la clasificación y el último resultado</sub></td></tr>
-  <tr><td width="50%"><img src="assets/captura-3.jpg" alt="Noticias con filtros por tema y la última crónica destacada"></td><td width="50%"><img src="assets/captura-4.jpg" alt="Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio"></td></tr>
-  <tr><td align="center"><sub>Noticias con filtros por tema y la última crónica destacada</sub></td><td align="center"><sub>Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Portada: «Espartanas» y el titular «De Pozuelo a la élite.»"></td><td width="50%"><img src="assets/captura-2.jpg" alt="Entradas: el próximo partido en casa, los tres turnos de compra y los siguientes a la venta"></td></tr>
+  <tr><td align="center"><sub>Portada: «Espartanas» y el titular «De Pozuelo a la élite.»</sub></td><td align="center"><sub>Entradas: el próximo partido en casa, los tres turnos de compra y los siguientes a la venta</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-3.jpg" alt="Noticias con filtros por tema, la última destacada y lo que cuenta la prensa"></td><td width="50%"><img src="assets/captura-4.jpg" alt="Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio"></td></tr>
+  <tr><td align="center"><sub>Noticias con filtros por tema, la última destacada y lo que cuenta la prensa</sub></td><td align="center"><sub>Socios 26/27, «La historia se viste de rojo», con los cuatro carnets y su precio</sub></td></tr>
   <tr><td width="50%"><img src="assets/captura-5.jpg" alt="Tienda con las equipaciones de la Liga Guerreras Iberdrola: la roja y la rosa"></td><td width="50%"><img src="assets/ui-movil.jpg" alt="La portada en el móvil, con los botones para hacerse socio y comprar entradas"></td></tr>
   <tr><td align="center"><sub>Tienda con las equipaciones de la Liga Guerreras Iberdrola: la roja y la rosa</sub></td><td align="center"><sub>La portada en el móvil, con los botones para hacerse socio y comprar entradas</sub></td></tr>
 </table>
